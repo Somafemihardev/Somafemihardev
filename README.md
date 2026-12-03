@@ -1,23 +1,25 @@
 # Hi, I'm Oluwasegunfunmi Matthew Ogunlowo
 
 I study Applied Physics and Electronics at the **University of Lagos** (B.Sc., expected 2027).
-My work combines physics, electronics and computing: digital hardware design in Verilog,
-RF and PCB design in KiCad, and numerical modelling of materials with density functional theory.
+My work combines physics, electronics and computing: digital hardware design from Verilog to chip
+layout, RF and PCB design in KiCad, and numerical modelling of materials with density functional theory.
 
 ## Projects
 
 | Project | What it is |
 |---|---|
-| [verilog-fsm-designs](https://github.com/Somafemihardev/verilog-fsm-designs) | Synthesizable Verilog FSMs with self-checking testbenches. They are simulated in Icarus Verilog, synthesized with Yosys, and tested on every push with GitHub Actions. |
+| [rtl-to-gds-sky130](https://github.com/Somafemihardev/rtl-to-gds-sky130) | My fluid level controller taken from RTL to a GDSII layout on the SkyWater 130 nm process with LibreLane (OpenLane 2). DRC-, LVS- and antenna-clean, with timing met at every corner. |
+| [verilog-fsm-designs](https://github.com/Somafemihardev/verilog-fsm-designs) | Six synthesizable Verilog modules: a fluid level controller FSM, a UART transmitter (with optional parity) and receiver, and a two-detector coincidence counter for particle physics. Each has a self-checking testbench, a Yosys synthesis check and GitHub Actions CI. |
 
 ## Currently working on
 
+- Designing a USB transistor curve tracer (ESP32, 16-bit ADCs) that fits SPICE model parameters to measured devices
 - A 2.4 GHz WLAN power-amplifier board built around the Skyworks SE2623L, designed in KiCad
 - An antenna design simulated in 4nec2
 
 ## Skills
 
-- **Hardware and EDA:** Verilog/RTL, Icarus Verilog, GTKWave, Yosys, Verilator, OpenLane, KiCad, ngspice, 4nec2, ESP32 firmware (C++)
+- **Hardware and EDA:** Verilog/RTL, Icarus Verilog, GTKWave, Verilator, Yosys, LibreLane/OpenLane, OpenROAD, Magic, KLayout, Netgen, KiCad, ngspice, 4nec2, ESP32 firmware (C++)
 - **Programming:** Python (NumPy, SciPy, matplotlib), C/C++, MATLAB, Git, Linux/WSL, Django REST, React/Next.js
 - **Physics and maths:** electrodynamics, solid-state physics, density functional theory, numerical methods
 
