@@ -10,6 +10,7 @@ layout, RF and PCB design in KiCad, and numerical modelling of materials with de
 |---|---|
 | [rtl-to-gds-sky130](https://github.com/Somafemihardev/rtl-to-gds-sky130) | My fluid level controller taken from RTL to a GDSII layout on the SkyWater 130 nm process with LibreLane (OpenLane 2). DRC-, LVS- and antenna-clean, with timing met at every corner. |
 | [verilog-fsm-designs](https://github.com/Somafemihardev/verilog-fsm-designs) | Six synthesizable Verilog modules: a fluid level controller FSM, a UART transmitter (with optional parity) and receiver, and a two-detector coincidence counter for particle physics. Each has a self-checking testbench, a Yosys synthesis check and GitHub Actions CI. |
+| [transistor-characterisation](https://github.com/Somafemihardev/transistor-characterisation) | A BJT, a JFET and a power MOSFET characterised in ngspice, with Python extraction of β, r_in, r_out, g_m, r_d, μ and V_th. CI checks every extracted value against its SPICE model. |
 
 ## Currently working on
 
